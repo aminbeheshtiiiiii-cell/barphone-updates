@@ -1,6 +1,6 @@
 {
- "version": "3.5.9",
- "notes": "تسویه زودهنگام بر اساس روز، فرم کارکرده سیاه‌وسفید یک‌صفحه‌ای، نصب‌کننده",
+ "version": "3.6.0",
+ "notes": "چاپ اپل‌آیدی با قالب ثابت A5",
  "url": "https://raw.githubusercontent.com/aminbeheshtiiiiii-cell/barphone-updates/main/update.zip",
- "sha256": "4cfae247bc3c297b603ccc530ae1042ab0cdbb2988ed33cd05d73804861fe5ef"
+ "sha256": "23beb58c685c23e5167741be95eb91b35e7adf72756d93dd8e48616a7bc984d2"
 }
