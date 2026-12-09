@@ -1,6 +1,6 @@
 {
- "version": "3.6.1",
- "notes": "تنظیم آدرس جستجوی سایت‌ها",
+ "version": "3.6.2",
+ "notes": "اصلاح چاپ اپل‌آیدی (بدون آدرس بالای صفحه، بدون حاشیه)",
  "url": "https://raw.githubusercontent.com/aminbeheshtiiiiii-cell/barphone-updates/main/update.zip",
- "sha256": "6bc1059acfb5665de24058badb4605808c7ceeac58f0a873b68304817242fa19"
+ "sha256": "af30c58881e00aa45f75f69eb4d6db1e0c6175a51e40adda3fccd589e45731c7"
 }
